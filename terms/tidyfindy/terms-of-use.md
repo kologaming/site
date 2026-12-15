@@ -1,5 +1,5 @@
 ---
-title: Privacy Policy
+title: Terms of Use
 ---
 
 <style>
