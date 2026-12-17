@@ -1,6 +1,6 @@
 # Customer Support
 
-_Last updated: December 15, 2026_
+_Last updated: December 17, 2026_
 
 Welcome to the support page for **Tidy & Findy**. If something does not work, if you have a question, or if you want to share feedback, we're here to help!
 
@@ -39,4 +39,4 @@ A: Progress is saved on your device only, so we cannot restore it.
 ---
 
 ### Q: Do you collect any personal information?
-A: We do not ask for your name or contact details. Google services may collect some data for ads and analytics. Read our [Privacy Policy](https://gms.kolotii.com/privacy-policy/tidyfindy/privacy-policy) and [Terms of Use](https://gms.kolotii.com/terms/tidyfindy/terms-of-use) for full details.
+A: We do not ask for your name or contact details. Google services may collect some data for ads and analytics. If the game asked you about game data, you can change your answer in **Pause → Settings → Share game data**. Read our [Privacy Policy](https://gms.kolotii.com/privacy-policy/tidyfindy/privacy-policy) and [Terms of Use](https://gms.kolotii.com/terms/tidyfindy/terms-of-use) for full details.

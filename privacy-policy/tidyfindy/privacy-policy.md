@@ -22,7 +22,7 @@ a {
 
 # Privacy Policy
 
-_Last updated: December 15, 2026_
+_Last updated: December 17, 2026_
 
 This Privacy Policy describes how your information is handled when you use the **Tidy & Findy** mobile game ("the App").
 
@@ -36,7 +36,7 @@ However, please note:
 
 ## Your Saved Game
 
-Your progress and coins are saved **on your device**. We do not receive this saved game. If you delete the App, the saved game is deleted too, but a device backup that you make can still contain a copy.
+Your progress, coins, settings and your answer about game data are saved **on your device**. We do not receive this saved game. If you delete the App, the saved game is deleted too, but a device backup that you make can still contain a copy.
 
 ## Advertising
 
@@ -58,13 +58,25 @@ Please review the [Google Privacy Policy](https://policies.google.com/privacy) a
 
 ## Analytics
 
-Where the law does not require your consent, the App uses **Google Analytics for Firebase** to collect simple game events, for example "level started", "level won" or "video watched", with the level number, the attempt and the time played. Firebase also collects an app instance ID, your device model, your operating system and an approximate location based on your IP address. Where consent is required, the App does not send these events.
+The App can use **Google Analytics for Firebase** to collect simple data about the game. We use it only to make the game better and to find problems.
 
-We use this data only to improve the game and to find problems. It does not include your name or contact details. More information: [Privacy in Firebase](https://firebase.google.com/support/privacy).
+**In the European Economic Area, the UK and Switzerland**, the App asks you first: "Can we use your game data?" This question is separate from Google's consent form for ads. We collect game data only if you say **Yes**. If you say No, or if you do not answer, the App does not collect it. The game is the same with each answer.
+
+**Where the law does not require your consent**, the App collects this data without this question. If the App shows you a US privacy message and you opt out there, the App does not collect it.
+
+**What we collect:**
+
+- Game events, for example "level started", "level won", "video watched" or "story opened", with details such as the level number, the attempt and the time played
+- An app instance ID (a random number for this copy of the App)
+- Your device model, operating system and app version
+- Your approximate location, based on your IP address
+
+This data does not include your name or contact details. Google processes it for us, and can do this in other countries, such as the United States. We set Google Analytics to delete data that is linked to an app instance ID after 14 months. We can keep summary numbers, which do not identify you, for longer. More information: [Privacy in Firebase](https://firebase.google.com/support/privacy).
 
 ## Your Choices and Rights
 
-- Where a privacy choice is available for your region, you can change it any time in the App: open **Pause → Privacy settings**.
+- **Game data:** if the App asked you about game data, you can change your answer any time. Open **Pause → Settings → Share game data**. When you turn it off, the App stops the collection and resets its app instance ID. This does not delete the data that we already received. Email us if you want us to delete it.
+- **Ads:** where a privacy choice for ads is available for your region, you can change it any time. Open **Pause → Settings → Privacy settings**.
 - Deleting the App stops all further collection.
 - Depending on where you live, you can ask to see, correct or delete data about you, or object to its use. Email us and we will help. The App has no account, so we may need details from you to find the data. You can also complain to the data protection authority in your country.
 
